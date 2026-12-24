@@ -7,16 +7,14 @@ Une table de jeu de rôle pour **Windows** et **Android** : le MJ ouvre sa table
 - Chat vocal avec des voix modifiées (monstre, dragon, lutin, fantôme…).
 - Un petit JDR original, « Lanternes », est fourni pour essayer.
 
-L'application installée s'appelle « Table de jeu ».
-
 ## Télécharger
 
 [**Dernière version**](https://github.com/Lenatyl/Table-de-JDR/releases/latest)
 
-- **Windows 10 ou 11** : `Table-de-jeu.exe`. Rien à installer, double-clique dessus. Windows peut afficher un avertissement, car l'application vient d'un auteur qu'il ne connaît pas.
-- **Android 10 ou plus** : `Table-de-jeu.apk`. Ouvre-le sur le téléphone et autorise l'installation.
+- **Windows 10 ou 11** : `Table-de-JDR.exe`. Rien à installer, double-clique dessus. Windows peut afficher un avertissement, car l'application vient d'un auteur qu'il ne connaît pas.
+- **Android 10 ou plus** : `Table-de-JDR.apk`. Ouvre-le sur le téléphone et autorise l'installation.
 
-Les fichiers `maj.txt` et `maj.sig` servent aux mises à jour automatiques : pas besoin de les prendre.
+Les autres fichiers (`Table-de-jeu.*`, `maj.txt`, `maj.sig`) servent aux mises à jour automatiques : pas besoin de les prendre.
 
 ## Tes parties
 
