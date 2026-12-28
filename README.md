@@ -15,7 +15,7 @@ Une table de jeu de rôle pour **Windows** et **Android** : le MJ ouvre sa table
 - **Windows 10 ou 11** : `Table-de-JDR.exe`. Rien à installer, double-clique dessus. Windows peut afficher un avertissement, car l'application vient d'un auteur qu'il ne connaît pas.
 - **Android 10 ou plus** : `Table-de-JDR.apk`. Ouvre-le sur le téléphone et autorise l'installation.
 
-Les autres fichiers (`Table-de-jeu.*`, `maj.txt`, `maj.sig`) servent aux mises à jour automatiques : pas besoin de les prendre.
+Les autres fichiers (`maj.txt`, `maj.sig`) servent aux mises à jour automatiques : pas besoin de les prendre.
 
 ## Tes parties
 
